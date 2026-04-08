@@ -22,15 +22,15 @@ A comprehensive full-stack application for managing advertising campaigns with A
 ## 📸 Application Screenshots
 
 ### Login Screen
-![Login Screen](assets/login_screenshot.png)
+![Login Screen](assets/login_screenshot.svg)
 Secure login interface with demo credentials for easy access to the platform.
 
 ### Campaign Dashboard
-![Campaign Dashboard](assets/campaign_dashboard.png)
+![Campaign Dashboard](assets/campaign_dashboard.svg)
 Comprehensive dashboard showing campaign performance metrics including impressions, clicks, CTR, conversions, spend, and ROAS.
 
 ### AI Creative Brief Builder
-![AI Creative Brief Builder](assets/creative_brief_builder.png)
+![AI Creative Brief Builder](assets/creative_brief_builder.svg)
 Step-by-step AI-powered creative brief builder with client information collection and progress tracking.
 
 ## 🛠️ Installation & Setup

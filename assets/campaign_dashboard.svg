@@ -1,0 +1,52 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f8f9fa"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="200" height="600" fill="#2d3748"/>
+  <text x="20" y="40" fill="white" font-size="18" font-family="Arial">Campaign Hub</text>
+  <text x="20" y="80" fill="#cbd5e0" font-size="14" font-family="Arial">Dashboard</text>
+  <text x="20" y="110" fill="#cbd5e0" font-size="14" font-family="Arial">Clients</text>
+  <text x="20" y="140" fill="#cbd5e0" font-size="14" font-family="Arial">Campaigns</text>
+  <text x="20" y="170" fill="#4299e1" font-size="14" font-family="Arial">Creative Brief AI</text>
+  <text x="20" y="200" fill="#cbd5e0" font-size="14" font-family="Arial">Settings</text>
+  
+  <!-- Main Content -->
+  <text x="230" y="40" fill="#2d3748" font-size="24" font-family="Arial">Performance Snapshot</text>
+  
+  <!-- Metrics Cards -->
+  <rect x="230" y="70" width="160" height="100" fill="white" stroke="#e2e8f0" stroke-width="1" rx="5"/>
+  <text x="240" y="90" fill="#718096" font-size="12" font-family="Arial">Impressions</text>
+  <text x="240" y="115" fill="#2d3748" font-size="24" font-family="Arial">180,000</text>
+  <text x="240" y="140" fill="#48bb78" font-size="12" font-family="Arial">↑ 12.5%</text>
+  
+  <rect x="410" y="70" width="160" height="100" fill="white" stroke="#e2e8f0" stroke-width="1" rx="5"/>
+  <text x="420" y="90" fill="#718096" font-size="12" font-family="Arial">Clicks</text>
+  <text x="420" y="115" fill="#2d3748" font-size="24" font-family="Arial">5,400</text>
+  <text x="420" y="140" fill="#f56565" font-size="12" font-family="Arial">↓ 1.7%</text>
+  
+  <rect x="590" y="70" width="160" height="100" fill="white" stroke="#e2e8f0" stroke-width="1" rx="5"/>
+  <text x="600" y="90" fill="#718096" font-size="12" font-family="Arial">CTR</text>
+  <text x="600" y="115" fill="#2d3748" font-size="24" font-family="Arial">3.00%</text>
+  
+  <rect x="230" y="190" width="160" height="100" fill="white" stroke="#e2e8f0" stroke-width="1" rx="5"/>
+  <text x="240" y="210" fill="#718096" font-size="12" font-family="Arial">Conversions</text>
+  <text x="240" y="235" fill="#2d3748" font-size="24" font-family="Arial">150</text>
+  
+  <rect x="410" y="190" width="160" height="100" fill="white" stroke="#e2e8f0" stroke-width="1" rx="5"/>
+  <text x="420" y="210" fill="#718096" font-size="12" font-family="Arial">Spend</text>
+  <text x="420" y="235" fill="#2d3748" font-size="24" font-family="Arial">$12,000</text>
+  <text x="420" y="260" fill="#f56565" font-size="12" font-family="Arial">↓ 14.8%</text>
+  
+  <rect x="590" y="190" width="160" height="100" fill="white" stroke="#e2e8f0" stroke-width="1" rx="5"/>
+  <text x="600" y="210" fill="#718096" font-size="12" font-family="Arial">ROAS</text>
+  <text x="600" y="235" fill="#2d3748" font-size="24" font-family="Arial">1.50x</text>
+  
+  <!-- Date Range Filter -->
+  <rect x="600" y="320" width="150" height="30" fill="white" stroke="#e2e8f0" stroke-width="1" rx="5"/>
+  <text x="610" y="340" fill="#4a5568" font-size="12" font-family="Arial">Last 7d ▼</text>
+  
+  <!-- Search and Notifications -->
+  <rect x="500" y="30" width="200" height="25" fill="white" stroke="#e2e8f0" stroke-width="1" rx="5"/>
+  <text x="510" y="47" fill="#a0aec0" font-size="12" font-family="Arial">Search campaigns...</text>
+  <circle cx="730" cy="42" r="8" fill="#e2e8f0"/>
+  <text x="726" y="47" fill="#4a5568" font-size="10" font-family="Arial">🔔</text>
+</svg>
