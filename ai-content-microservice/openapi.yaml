@@ -1,0 +1,76 @@
+openapi: 3.0.3
+info:
+  title: AI Content Generation Microservice
+  version: 1.0.0
+servers:
+  - url: http://localhost:4100
+paths:
+  /health:
+    get:
+      summary: Health status and model info
+      responses:
+        '200':
+          description: OK
+  /generate/copy:
+    post:
+      summary: Generate ad copy
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [product, tone, platform, word_limit]
+              properties:
+                product:
+                  type: string
+                tone:
+                  type: string
+                platform:
+                  type: string
+                word_limit:
+                  type: integer
+      responses:
+        '200':
+          description: Generated copy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  headline: { type: string }
+                  body: { type: string }
+                  cta: { type: string }
+  /generate/social:
+    post:
+      summary: Generate social captions
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [platform, campaign_goal, brand_voice]
+              properties:
+                platform: { type: string }
+                campaign_goal: { type: string }
+                brand_voice: { type: string }
+      responses:
+        '200':
+          description: 5 caption options
+  /generate/hashtags:
+    post:
+      summary: Generate hashtags
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [content, industry]
+              properties:
+                content: { type: string }
+                industry: { type: string }
+      responses:
+        '200':
+          description: 10 relevant hashtags
